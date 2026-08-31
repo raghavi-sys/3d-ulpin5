@@ -1,0 +1,20 @@
+{
+  "name": "3d-ulpin-mapping-system",
+  "version": "1.0.0",
+  "description": "3D ULPIN — Volumetric Urban Property Mapping System (ISO 19152 LADM)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "node server.js"
+  },
+  "keywords": [
+    "threejs",
+    "gis",
+    "cadastre",
+    "ladm",
+    "iso-19152",
+    "3d-ulpin"
+  ],
+  "author": "",
+  "license": "MIT"
+}
